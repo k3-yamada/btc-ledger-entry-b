@@ -53,7 +53,7 @@ function decide(raw: string): string {
     }
   } else if (t < buyStoppedUntil) {
     return HOLD;
-  } else if (deviation < -0.012 && momentum > -0.035) {
+  } else if (deviation < -0.010 && momentum > -0.035) {
     s.pending = { side: 'buy', t };
     return '{"action":"buy","pct":20}\n';
   }
